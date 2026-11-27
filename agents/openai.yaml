@@ -1,0 +1,4 @@
+interface:
+  display_name: "招聘公告变更核对"
+  short_description: "按招聘批次和岗位代码逐项比对官方公告与附件，核对改报资格、操作期限和原文位置"
+  default_prompt: "请用 $cn-hiring-notice-diff 核对我报考的岗位在补充公告中发生了哪些变化。"
